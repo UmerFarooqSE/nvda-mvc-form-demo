@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "NVDA Form Demo";
+}
+
+<div class="text-center">
+    <h1 class="display-4">NVDA Form Demo</h1>
+    <p>The same contact form, built two ways. Test each page with a screen reader and compare what you hear.</p>
+</div>
+
+<ul>
+    <li><a asp-controller="Home" asp-action="Before">Before: placeholder-only fields, red-only errors, a div as the button</a></li>
+    <li><a asp-controller="Home" asp-action="After">After: real labels, readable error text, a real button, focus on the first error</a></li>
+</ul>

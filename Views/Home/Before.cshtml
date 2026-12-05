@@ -1,0 +1,10 @@
+@{
+    ViewData["Title"] = "Before Page";
+    @model ContactForm
+}
+<form asp-action="Before" method="post">
+    <input asp-for="FullName" placeholder="Full name" />
+    <input asp-for="Email" placeholder="Email address" />
+
+    <div class="fake-button" onclick="this.closest('form').submit()">Submit</div>
+</form>
