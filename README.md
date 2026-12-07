@@ -1,7 +1,5 @@
 # NVDA MVC Form Demo
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
 The same ASP.NET Core MVC contact form, built two ways, and tested with the NVDA screen reader.
 
 1. **Before:** placeholders only, errors shown only as a red border, a `div` styled as a button, and no focus handling after a failed submit.
@@ -63,3 +61,5 @@ Tested with NVDA 2026.3.2 and Google Chrome 158 on Windows.
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
