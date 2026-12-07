@@ -2,12 +2,36 @@
     ViewData["Title"] = "NVDA Form Demo";
 }
 
-<div class="text-center">
-    <h1 class="display-4">NVDA Form Demo</h1>
-    <p>The same contact form, built two ways. Test each page with a screen reader and compare what you hear.</p>
-</div>
+<h1>NVDA Form Demo</h1>
+<p class="lead">The same contact form, built two ways. Submit each one with empty fields, then listen to it with a screen reader.</p>
 
-<ul>
-    <li><a asp-controller="Home" asp-action="Before">Before: placeholder-only fields, red-only errors, a div as the button</a></li>
-    <li><a asp-controller="Home" asp-action="After">After: real labels, readable error text, a real button, focus on the first error</a></li>
-</ul>
+<div class="row g-4 mt-2">
+    <div class="col-md-6">
+        <section class="card h-100">
+            <div class="card-body">
+                <h2 class="h4">Before</h2>
+                <ul>
+                    <li>Placeholders only, no labels</li>
+                    <li>Errors shown only as a red border</li>
+                    <li>A <code>div</code> styled as a button</li>
+                    <li>Focus goes back to the top after a failed submit</li>
+                </ul>
+                <a class="btn btn-outline-primary" asp-controller="Home" asp-action="Before">Open the Before page</a>
+            </div>
+        </section>
+    </div>
+    <div class="col-md-6">
+        <section class="card h-100">
+            <div class="card-body">
+                <h2 class="h4">After</h2>
+                <ul>
+                    <li>Visible labels linked to each field</li>
+                    <li>Error text linked with <code>aria-describedby</code></li>
+                    <li>A real <code>button</code></li>
+                    <li>Focus moves to the first error</li>
+                </ul>
+                <a class="btn btn-outline-primary" asp-controller="Home" asp-action="After">Open the After page</a>
+            </div>
+        </section>
+    </div>
+</div>
